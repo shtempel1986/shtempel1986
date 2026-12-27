@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Paul Ledovskih 👋
 
-<!--
-**shtempel1986/shtempel1986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fullstack Web Developer** with 7+ years in IT, focused on building and scaling web applications, CRM, accounting, and finance platforms. Available for **remote project-based and contract work**.
 
-Here are some ideas to get you started:
+#### Tech Stack
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML5, CSS3
+- **Backend:** Node.js (Express, NestJS, Fastify), PHP (Laravel, Yii2, WordPress), Go
+- **Databases & Infra:** PostgreSQL, MySQL, Prisma, REST APIs, Docker, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I Work On
+- End-to-end web applications, client portals, and B2B dashboards
+- CRM, accounting, and financial platforms (roles, integrations, automation)
+- API development, third-party integrations, refactoring, and support for existing codebases
+
+#### Working Format
+- Strictly remote, project-based or contract engagements
+- Experienced working independently or alongside product/engineering teams
